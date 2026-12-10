@@ -3,7 +3,7 @@ window.THIRDSPACE_CONFIG = {
   "operator": "",
   "email": "info@freedomlog.org",
   "address": "",
-  "rent": "https://docs.google.com/forms/d/e/1FAIpQLSddSKJh5OqHISiKX6QYoFYISixkIgivP001_H0y68gQnHdfAg/viewform?usp=header",
-  "host": "https://forms.gle/z6EekUpUpBhVWEfA8",
+  "rent": "https://forms.gle/s7Rm71pDiuJcUWZWA",
+  "host": "https://forms.gle/JYn16kFWK9yjvqUX8",
   "categories": {}
 };
